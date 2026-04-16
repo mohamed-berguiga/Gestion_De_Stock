@@ -1,0 +1,75 @@
+/* Bouton Ajouter */
+.add-btn {
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Table des utilisateurs */
+.users-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.users-table th, .users-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.users-table th:last-child,
+.users-table td:last-child {
+    text-align: right; /* Aligne tout le contenu de la dernière colonne à droite */
+}
+
+
+/* Boutons actions */
+.edit-btn {
+    padding: 5px 10px;
+    background-color: #ffc107;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+.edit-btn:hover {
+    background-color: #e0a800;
+}
+
+.delete-btn {
+    padding: 5px 10px;
+    background-color: #dc3545;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .users-table th, .users-table td {
+        padding: 8px;
+    }
+
+    .add-btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}

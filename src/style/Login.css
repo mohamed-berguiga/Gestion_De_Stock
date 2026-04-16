@@ -1,0 +1,57 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.login-form {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+}
+
+.login-form h2 {
+    margin-bottom: 20px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-form button:hover {
+    background-color: #0056b3;
+}
+
+.login-form button.register-link {
+    background-color: transparent; /* pas de fond */
+    color: gray;                  /* texte gris */
+    border: none;                 /* pas de bordure */
+    text-decoration: underline;   /* souligné */
+    cursor: pointer;
+    width: auto;                  /* ne prend pas toute la largeur */
+    margin-top: 10px;             /* espacement */
+    padding: 0;                   /* pas de padding */
+}
+
+.login-form button.register-link:hover {
+    color: darkgray; /* couleur légèrement plus foncée au survol */
+}

@@ -1,0 +1,77 @@
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f0f2f5, #d9e4f5);
+    padding: 20px;
+}
+
+.register-form {
+    background-color: #fff;
+    padding: 40px ;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    width: 400px;
+    max-width: 100%;
+    text-align: center;
+    transition: transform 0.2s ease;
+}
+
+.register-form:hover {
+    transform: translateY(-3px);
+}
+
+.register-form h2 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.register-form input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: border 0.2s ease;
+}
+
+.register-form input:focus {
+    outline: none;
+    border: 1px solid #007bff;
+    box-shadow: 0 0 4px rgba(0,123,255,0.3);
+}
+
+.register-form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #007bff;
+    border: none;
+    color: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.register-form button:hover {
+    background-color: #0056b3;
+}
+.register-form button.register-link {
+    background-color: transparent; /* pas de fond */
+    color: gray;                  /* texte gris */
+    border: none;                 /* pas de bordure */
+    text-decoration: underline;   /* souligné */
+    cursor: pointer;
+    width: auto;                  /* ne prend pas toute la largeur */
+    margin-top: 10px;             /* espacement */
+    padding: 0;                   /* pas de padding */
+}
+
+.register-form button.register-link:hover {
+    color: darkgray; /* couleur légèrement plus foncée au survol */
+}
